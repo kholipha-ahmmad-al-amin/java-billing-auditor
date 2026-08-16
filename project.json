@@ -1,0 +1,17 @@
+{
+  "number": 216,
+  "name": "java-billing-auditor",
+  "title": "Java Billing Auditor",
+  "niche": "tenant usage billing service",
+  "target_user": "SaaS backend learners",
+  "primary_skill": "Java service design",
+  "secondary_skills": "Auditor, validation, documentation, privacy-aware sample data",
+  "stack": "java",
+  "kind": "java",
+  "workflow": "check inputs against rules and produce remediation actions for tenant usage billing service.",
+  "input_data": "structured input records",
+  "expected_output": "audit report with failed rules",
+  "uniqueness": "Domain java-billing addresses tenant usage billing service; workflow auditor uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 22,
+  "workflow_index": 6
+}
